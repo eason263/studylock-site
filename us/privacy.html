@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>StudyLock: Learn to Unlock — Privacy Policy</h1>
-<p class="meta">Effective December 11, 2026 · Contact: <a href="mailto:sgwatchs@gmail.com">sgwatchs@gmail.com</a></p>
+<p class="meta">Effective December 23, 2026 · Contact: <a href="mailto:sgwatchs@gmail.com">sgwatchs@gmail.com</a></p>
 <nav><a href="./">Support</a></nav>
 
 <section id="en">
@@ -26,14 +26,15 @@
 <li><strong>Whether English is unlocked</strong>, as the App Store last reported it.</li>
 <li><strong>Apps and websites the parent allows</strong> while locked. iOS and iPadOS give StudyLock these only as opaque tokens; StudyLock cannot read which apps they are. When the child opens a locked app, the system lets StudyLock show that app's name on the block screen; the name is not stored. StudyLock never sees how long any app is used.</li>
 <li><strong>The parent PIN</strong>, kept only as a salted, one-way hash in the device's Keychain. The PIN itself is never stored.</li>
+<li><strong>The parent's three security questions</strong>, for resetting a forgotten PIN: the questions, including any the parent writes, and each answer only as a salted, one-way hash, all in the device's Keychain. The answers themselves are never stored.</li>
 <li><strong>Quiz history</strong>: for each finished quiz, when it started and finished, the grade and difficulty, the pass mark, whether it was passed or ran out of time, and for each question its text, subject and topic, the correct answer, and the answer the child chose or typed. It is used only to show the parent a learning report on this device. The newest 300 quizzes are kept; the file is encrypted whenever the device is locked. (If the file is ever damaged, it is kept aside on the device rather than overwritten.)</li>
 <li><strong>A short record of attempts to get around StudyLock</strong> (for example the clock being moved back during an unlock, or repeated wrong PIN entries): only the type and the time, shown only to the parent.</li>
-<li><strong>Technical records StudyLock needs to run</strong>: the quiz in progress with the answers so far; timing records that keep the lock honest (when quiz unlocks were granted and for how long, the wait after a failed quiz, the device's time zone, and an identifier the system gives each restart, so a moved clock is noticed); the identifiers of questions already asked (so they aren't repeated too soon), the wrong-PIN wait timer, the setup state and permission mode, which alerts the parent has seen, and a short diagnostic log of lock and unlock events.</li>
+<li><strong>Technical records StudyLock needs to run</strong>: the quiz in progress with the answers so far; timing records that keep the lock honest (when quiz unlocks were granted and for how long, the wait after a failed quiz, the device's time zone, and an identifier the system gives each restart, so a moved clock is noticed); the identifiers of questions already asked (so they aren't repeated too soon), the wait timers after wrong PINs or wrong security answers, the setup state and permission mode, which alerts the parent has seen, and a short diagnostic log of lock and unlock events.</li>
 </ul>
 <p>StudyLock's developer never receives any of this. It is not sent anywhere.</p>
 
 <h3>Backups</h3>
-<p>Like other app data, StudyLock's data can be included in the device's own iCloud or computer backup if the device owner has turned backups on. Those backups are managed by Apple and the device owner, not by StudyLock. The parent PIN is not restored onto a different device; when StudyLock is restored onto a different device, it asks for setup again.</p>
+<p>Like other app data, StudyLock's data can be included in the device's own iCloud or computer backup if the device owner has turned backups on. Those backups are managed by Apple and the device owner, not by StudyLock. The parent PIN and the security questions are not restored onto a different device; when StudyLock is restored onto a different device, it asks for setup again.</p>
 
 <h3>Screen Time</h3>
 <p>StudyLock uses Apple's Screen Time frameworks (Family Controls, Managed Settings, Device Activity) to lock and unlock apps. Permission is granted by the parent on the device. These frameworks do not give StudyLock access to the child's usage data, and StudyLock does not request it.</p>
@@ -48,7 +49,7 @@
 <p>StudyLock is used by children under a parent's control. It collects no personal information from children (the subject of the Children's Online Privacy Protection Act, COPPA): nothing about a child leaves the device. It shows no advertising, has no links out of the app for a child to follow, and has no way for a child to contact anyone. The only purchase is behind the parent PIN.</p>
 
 <h3>Deleting data</h3>
-<p>Deleting StudyLock from the device deletes everything it stored, except anything already in an existing backup and, possibly, the parent PIN's hash: the system may keep Keychain items after an app is deleted. That hash is not the PIN itself, only StudyLock can read it, and it is replaced when StudyLock is set up again.</p>
+<p>Deleting StudyLock from the device deletes everything it stored, except anything already in an existing backup and, possibly, the parent PIN's hash and the security questions with their answers' hashes: the system may keep Keychain items after an app is deleted. The hashes are not the PIN or the answers themselves, only StudyLock can read these items, and they are replaced or removed when StudyLock is set up again.</p>
 
 <h3>Changes</h3>
 <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
